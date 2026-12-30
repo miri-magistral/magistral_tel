@@ -48,15 +48,15 @@ button.ic,#btns button,#t2{flex:none;width:44px;height:44px;padding:0;border-rad
 <div id="lotbox" style="display:none;position:fixed;left:8px;right:8px;top:calc(130px + env(safe-area-inset-top,0px));margin:auto;max-width:420px;text-align:center;background:#070b16e6;border:1px solid #44567e;border-radius:14px;padding:10px;z-index:4"><div id="lotmsg"></div><button id="pay" style="padding:8px 16px;font-size:15px;margin-top:8px"></button></div>
 <div id="btns"><button data-k="ArrowLeft">◀</button><button data-k="ArrowRight">▶</button><button data-k="ArrowDown" aria-label="Əyləc" style="color:#ff6b5a">■</button><button data-k="ArrowUp" aria-label="Qaz" style="color:#5dff9b">▲</button></div>
 <div id="over"><h2>Maşın sıradan çıxdı</h2><button id="again">Yenidən başla</button></div>
-<script src="lib/three.min.js"></script>
-<script src="lib/CopyShader.js"></script>
-<script src="lib/LuminosityHighPassShader.js"></script>
-<script src="lib/EffectComposer.js"></script>
-<script src="lib/RenderPass.js"></script>
-<script src="lib/ShaderPass.js"></script>
-<script src="lib/UnrealBloomPass.js"></script>
-<script src="lib/GLTFLoader.js"></script>
-<script src="lib/Reflector.js"></script>
+<script src="three.min.js"></script>
+<script src="CopyShader.js"></script>
+<script src="LuminosityHighPassShader.js"></script>
+<script src="EffectComposer.js"></script>
+<script src="RenderPass.js"></script>
+<script src="ShaderPass.js"></script>
+<script src="UnrealBloomPass.js"></script>
+<script src="GLTFLoader.js"></script>
+<script src="Reflector.js"></script>
 <script src="07.js"></script>
 <script src="niva.js"></script>
 <script src="06.js"></script>
@@ -663,4 +663,4 @@ onresize=()=>{cam.aspect=innerWidth/innerHeight;ren.setSize(innerWidth,innerHeig
 const show=v=>{menu=v;$('menu').style.display=v?'flex':'none';$('top').style.visibility=v?'hidden':'visible';for(const k in keys)keys[k]=false};
 $('go').onclick=()=>{audio();reset();show(false);$('go').blur()};$('pick').onclick=()=>{reset();build();show(true)};show(true);
 onresize();frame();
-</script><script src="lib/supabase.js"></script><script src="rims.js"></script><script src="config.js"></script><script src="yeni.js?v=13"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script></body></html>
+</script><script src="supabase.js"></script><script src="rims.js"></script><script src="config.js"></script><script src="yeni.js?v=13"></script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script></body></html>
